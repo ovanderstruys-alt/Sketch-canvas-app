@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sketch Canvas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Inter:wght@400;500;700&family=Lora:wght@500&family=Patrick+Hand&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div class="app" id="app">
+  <header class="top">
+    <button class="brand" id="menuBtn" aria-haspopup="menu" aria-expanded="false" title="Project menu">
+      <svg viewBox="0 0 26 26" aria-hidden="true"><rect x="2" y="2" width="14" height="14" rx="2" fill="currentColor"/><circle cx="17" cy="17" r="7" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+      <h1>Sketch</h1><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>
+    </button>
+    <nav class="tools" id="tools" aria-label="Tools"></nav>
+    <div class="acts" id="acts"></div>
+  </header>
+  <div class="work">
+    <aside class="panel left" id="left" aria-label="Layers and pages" hidden></aside>
+    <main class="stage" id="stage">
+      <canvas id="cv" aria-label="Drawing canvas"></canvas>
+      <textarea class="txt" id="txt" rows="1" aria-label="Text to place" autocomplete="off" spellcheck="false"></textarea>
+      <div class="corner tl" id="cTL"></div>
+      <div class="corner tr" id="cTR"></div>
+      <div class="props" id="props" role="toolbar" aria-label="Stroke, fill and size"></div>
+      <div class="toast" id="toast" role="status"></div>
+      <div class="p3" id="p3" hidden></div>
+    </main>
+    <aside class="panel right" id="right" aria-label="Settings" hidden></aside>
+  </div>
+  <section class="time" id="time" aria-label="Animation timeline" hidden></section>
+</div>
+<div class="menu" id="menu" role="menu" hidden></div>
+<div class="dlg" id="dlg" role="dialog" aria-modal="true" aria-labelledby="dlgT"><div class="card" id="dlgCard"></div></div>
+<input type="file" id="fImg" accept="image/*" hidden>
+<input type="file" id="fPrj" accept=".json,application/json" hidden>
+<input type="file" id="fAud" accept="audio/*" hidden>
+<input type="file" id="f3d" accept=".glb,.gltf,.obj,.stl" hidden>
+<script src="js/core.js"></script>
+<script src="js/brush.js"></script>
+<script src="js/vector.js"></script>
+<script src="js/guides.js"></script>
+<script src="js/tools.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/store.js"></script>
+<script src="js/anim.js"></script>
+<script src="js/scene3d.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
